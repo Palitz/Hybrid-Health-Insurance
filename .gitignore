@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.streamlit/
+.DS_Store
+.env
+venv/
